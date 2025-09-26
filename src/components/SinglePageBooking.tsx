@@ -287,7 +287,7 @@ export function SinglePageBooking({
                         className="w-full"
                       />
                       <p className="text-xs text-gray-600 mt-1">
-                        We'll send your ticket confirmation to this email
+                        We&apos;ll send your ticket confirmation to this email
                       </p>
                     </div>
 
